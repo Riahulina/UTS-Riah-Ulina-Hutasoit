@@ -4,6 +4,8 @@ export const AppStyles = StyleSheet.create({
   /* LAYOUT */
   container: {
     flex: 1,
+    backgroundColor: "#f8fbff",
+    padding: 15,
   },
 
   center: {
@@ -13,74 +15,93 @@ export const AppStyles = StyleSheet.create({
 
   /* CARD */
   card: {
-    backgroundColor: "#f390dd",
-    margin: 25,
-    padding: 25,
-    borderRadius: 20,
-    alignItems: "center",
-    elevation: 6,
+    backgroundColor: "#cadbfe", // putih clean
+    marginBottom: 15,
+    padding: 15,
+    borderRadius: 15,
+    elevation: 3,
   },
 
   section: {
-    backgroundColor: "#fff",
-    padding: 18,
-    borderRadius: 15,
-    marginBottom: 15,
+    backgroundColor: "#ffffff",
+    padding: 15,
+    borderRadius: 12,
+    marginBottom: 10,
   },
 
   /* TEXT */
   title: {
-    fontSize: 26,
+    fontSize: 24,
     fontFamily: "Floraison",
     marginBottom: 10,
     textAlign: "center",
+    color: "#333",
   },
 
   text: {
-    fontSize: 15,
+    fontSize: 14,
     fontFamily: "Poppins",
-    color: "#444",
+    color: "#555",
     textAlign: "center",
   },
-  text1: {
-    fontSize: 15,
-    fontFamily: "Poppins",
-    color: "#444",
-    textAlign: "justify",
-  },
 
-  buttonText: {
-    color: "#fff",
-    fontSize: 16,
-    fontFamily: "PoppinsBold",
-  },
-  buttonText1: {
-    color: "#fff",
-    fontSize: 16,
-    fontFamily: "SuperPopstar",
+  text1: {
+    fontSize: 14,
+    fontFamily: "Poppins",
+    color: "#555",
+    textAlign: "justify",
   },
 
   /* BUTTON */
   button: {
-    backgroundColor: "#ec4ec2",
-    paddingVertical: 12,
-    paddingHorizontal: 30,
-    borderRadius: 25,
-    alignItems: "center",
-    marginTop: 10,
-  },
-  button1: {
-    backgroundColor: "#f390dd",
-    paddingVertical: 12,
-    paddingHorizontal: 30,
-    borderRadius: 25,
+    backgroundColor: "#a0c4ff", // soft biru pastel
+    paddingVertical: 10,
+    paddingHorizontal: 25,
+    borderRadius: 20,
     alignItems: "center",
     marginTop: 10,
   },
 
+  button1: {
+    backgroundColor: "#bdb2ff", // soft ungu pastel
+    paddingVertical: 10,
+    paddingHorizontal: 25,
+    borderRadius: 20,
+    alignItems: "center",
+    marginTop: 10,
+  },
+
+  buttonText: {
+    color: "#fff",
+    fontSize: 15,
+    fontFamily: "PoppinsBold",
+  },
+
+  buttonText1: {
+    color: "#fff",
+    fontSize: 15,
+    fontFamily: "SuperPopstar",
+  },
+
   /* LIST */
   list: {
-    gap: 10,
-    marginTop: 6,
+    gap: 8,
+    marginTop: 5,
+  },
+
+  image: {
+    width: "50%",
+    aspectRatio: 16 / 9,
+    borderRadius: 15,
+    resizeMode: "cover",
+    alignSelf: "center",
+  },
+
+  cardTitle: {
+    fontSize: 18,
+    fontWeight: "bold",
+    marginTop: 10,
+    color: "#333",
+    textAlign: "center",
   },
 });

@@ -1,50 +1,110 @@
-# Welcome to your Expo app 👋
+# Aplikasi React Native Sederhana (Expo)
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+## 👩‍💻 Identitas
 
-## Get started
+- Nama: **Riah Ulina Hutasoit**
+- NIM: **2405102007**
+
+---
+
+## 📌Deskripsi Project
+
+Project ini merupakan aplikasi mobile sederhana yang dibuat menggunakan **React Native dengan Expo** sebagai bagian dari tugas praktikum mata kuliah Mobile Programming.
+
+Aplikasi ini menampilkan:
+
+- Teks perkenalan diri
+- Background dengan warna biru
+- Gambar dari assets lokal (medanbudaya.png)
+- Halaman Explore sederhana berisi informasi tempat wisata
+
+---
+
+## 🛠️ Teknologi yang Digunakan
+
+- React Native
+- Expo
+- TypeScript
+- Visual Studio Code
+
+---
+
+## Persyaratan
+
+Sebelum menjalankan project, pastikan sudah menginstall:
+
+- Node.js (versi LTS)
+- Expo CLI / Expo Go
+- Smartphone atau Emulator Android
+
+---
+
+## ▶️ Cara Menjalankan Project
 
 1. Install dependencies
 
-   ```bash
-   npm install
-   ```
-
-2. Start the app
-
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
 ```bash
-npm run reset-project
+npm install
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+2. Jalankan project
 
-## Learn more
+```bash
+npx expo start
+```
 
-To learn more about developing your project with Expo, look at the following resources:
+3. Scan QR Code menggunakan aplikasi **Expo Go** di HP
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+---
 
-## Join the community
+## Screenshot Aplikasi
 
-Join our community of developers creating universal apps.
+![Screenshot](assets/screenshot1.png)
+![Screenshot](assets/screenshot2.png)
+![Screenshot](assets/screenshot3.png)
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+---
+
+## 🎯 Fitur Aplikasi
+
+- Menampilkan teks biodata
+- Menampilkan gambar dari assets lokal
+- Tampilan UI sederhana
+- Halaman Explore dengan card
+
+---
+
+## 🔗 Link Repository GitHub
+
+Masukkan link repository GitHub Anda di sini:
+
+```
+https://github.com/Riahulina/UTS-Riah-Ulina-Hutasoit
+```
+
+---
+
+## 💡 Penjelasan Version Control (Git & GitHub)
+
+Version control adalah sistem yang digunakan untuk mengelola perubahan kode dalam suatu project. Pada project ini, saya menggunakan Git sebagai version control dan GitHub sebagai tempat penyimpanan repository secara online.
+
+Git memungkinkan saya untuk:
+
+- Menyimpan riwayat perubahan kode
+- Mengelola versi project
+- Menghindari kehilangan data
+
+GitHub digunakan untuk:
+
+- Menyimpan project secara online
+- Membagikan project kepada orang lain
+- Backup project agar lebih aman
+
+Penggunaan Git dan GitHub sangat penting meskipun project masih sederhana karena:
+
+1. Memudahkan dalam melacak perubahan kode
+2. Sebagai backup jika terjadi kerusakan atau kehilangan file
+3. Membantu kolaborasi jika bekerja dalam tim
+4. Melatih penggunaan tools yang digunakan di dunia kerja
+
+Dalam mata kuliah Mobile Programming, penggunaan GitHub juga penting untuk mengumpulkan tugas dan menunjukkan perkembangan project secara profesional.

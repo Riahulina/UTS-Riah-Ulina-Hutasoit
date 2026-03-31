@@ -8,22 +8,34 @@ export default function AboutScreen() {
 
   return (
     <ScrollView
-      style={[AppStyles.container, { padding: 20, backgroundColor: "#ffe3f7" }]}
+      style={[AppStyles.container, { padding: 20, backgroundColor: "#fefefe" }]}
     >
       {/* TITLE */}
-      <ThemedText type="title" style={AppStyles.title}>
+      <ThemedText
+        type="title"
+        style={[AppStyles.title, { textAlign: "center" }]}
+      >
         About Me 👩‍💻
       </ThemedText>
 
       {/* CARD */}
-      <View style={AppStyles.card}>
-        <ThemedText style={AppStyles.buttonText}>Riah Ulina</ThemedText>
-        <ThemedText style={{ opacity: 0.7 }}>Mahasiswa MI-4A</ThemedText>
+      <View style={[AppStyles.card, { alignItems: "center" }]}>
+        <ThemedText style={[AppStyles.buttonText, { textAlign: "center" }]}>
+          Riah Ulina
+        </ThemedText>
+        <ThemedText style={{ opacity: 0.7, textAlign: "center" }}>
+          Mahasiswa MI-4A
+        </ThemedText>
       </View>
 
       {/* ABOUT */}
       <View style={AppStyles.section}>
-        <ThemedText style={[AppStyles.text, { fontSize: 18, marginBottom: 8 }]}>
+        <ThemedText
+          style={[
+            AppStyles.text,
+            { fontSize: 18, marginBottom: 8, textAlign: "center" },
+          ]}
+        >
           Tentang Saya
         </ThemedText>
 
@@ -45,7 +57,10 @@ export default function AboutScreen() {
       </View>
 
       {/* BUTTON */}
-      <TouchableOpacity style={AppStyles.button1} onPress={() => router.back()}>
+      <TouchableOpacity
+        style={[AppStyles.button1, { alignSelf: "center", width: "60%" }]}
+        onPress={() => router.back()}
+      >
         <ThemedText style={AppStyles.buttonText}>Kembali</ThemedText>
       </TouchableOpacity>
     </ScrollView>
